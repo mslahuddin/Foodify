@@ -4,6 +4,7 @@ import { assets } from "../../assets/frontend_assets/assets";
 import { Link, useNavigate } from "react-router-dom";
 import { StoreContext } from "../../context/StoreContext";
 import { toast } from "react-toastify";
+import logo from '../../assets/frontend_assets/maestr.jpg';
 
 const Navbar = ({ setShowLogin }) => {
   const [menu, setMenu] = useState("home");
@@ -18,9 +19,10 @@ const Navbar = ({ setShowLogin }) => {
   }
   return (
     <div className="navbar">
-      <Link to="/">
-        <img src={assets.logo} alt="" className="logo" />
-      </Link>
+    <Link to="/">
+  <img src={logo} alt="Logo" className="logo" />
+</Link>
+
       <ul className="navbar-menu">
         <Link
           to="/"
